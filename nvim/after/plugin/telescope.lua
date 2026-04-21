@@ -1,4 +1,8 @@
 
+require('telescope').setup({
+    defaults = { preview = { treesitter = false } },
+})
+
 local builtin = require('telescope.builtin')
 vim.keymap.set('n', '<leader>ft', builtin.find_files, { desc = 'Telescope find files' })
 vim.keymap.set('n', '<C-p>', builtin.git_files, {})
